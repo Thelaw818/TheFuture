@@ -1,6 +1,6 @@
 {
-  "generated": "2026-10-20",
-  "total_files": 463,
+  "generated": "2026-12-06",
+  "total_files": 478,
   "files": [
     {
       "path": "assets/coa/000c296adb6a7c1f9788.png",
@@ -2316,6 +2316,126 @@
       "path": "assets/coa/images/janoshik/tirzepatide/Tirzepatide-30mg-2026-10-27.jpg",
       "bytes": 54519,
       "sha256": "8cb4e3c590ec1b362cabd921ac8ebc35a4cfe22cdbc5324ed6b3866e4da076ea"
+    },
+    {
+      "path": "assets/coa/images/janoshik/bpc-157/bpc-157-10mg-2026-12-01-COA-0109.jpg",
+      "bytes": 51586,
+      "sha256": "b0b4028ea1c6a4b1b6e9ac824ac644d2dacf6ff5909ab53425e87b0ba5b3d079",
+      "lab": "Janoshik",
+      "product": "BPC-157",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/gold-standard-analytics/bpc-157-tb-500/bpc-157-tb-500-20mg-2026-11-17-COA-0110.jpg",
+      "bytes": 71536,
+      "sha256": "224934fb65ab01d389a5743b222db64e38afa8b4c20d24b745feca4d6203c65d",
+      "lab": "Gold Standard Analytics",
+      "product": "BPC-157 / TB-500",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/janoshik/epithalon/epithalon-10mg-2026-12-01-COA-0111.jpg",
+      "bytes": 49292,
+      "sha256": "29be49b2c6b152f384a70316e610867bc6799b113a491ca9b25e18a02a294573",
+      "lab": "Janoshik",
+      "product": "Epithalon",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/gold-standard-analytics/ghk-cu/ghk-cu-strength-unreported-2026-11-17-COA-0112.jpg",
+      "bytes": 66143,
+      "sha256": "89f33f5c7e63d8a91ffda9d5737914fe40f7c72260f548bab81e303f84795d43",
+      "lab": "Gold Standard Analytics",
+      "product": "GHK-Cu",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/freedom-diagnostics/ghk-cu/ghk-cu-100mg-2026-11-13-COA-0113.jpg",
+      "bytes": 92021,
+      "sha256": "a06eea8925b0958b406d77a90ded919c6423dbfa203e6f119b08be4e14165fd9",
+      "lab": "Freedom Diagnostics",
+      "product": "GHK-Cu",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/gold-standard-analytics/glow/glow-strength-unreported-2026-11-17-COA-0114.jpg",
+      "bytes": 75484,
+      "sha256": "dd2132a140536fa9fb0704a6c672dc54668958bbc71355735acbc3a800f8d4f5",
+      "lab": "Gold Standard Analytics",
+      "product": "GLOW",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/gold-standard-analytics/ipamorelin/ipamorelin-strength-unreported-2026-11-17-COA-0115.jpg",
+      "bytes": 67164,
+      "sha256": "460a139210d464774943ba92afbc6694dc40c89f03a9b6a55c3f68be5a688482",
+      "lab": "Gold Standard Analytics",
+      "product": "Ipamorelin",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/gold-standard-analytics/klow/klow-strength-unreported-2026-11-17-COA-0116.jpg",
+      "bytes": 72680,
+      "sha256": "54bc7c3e5a1a1d59804e5cff7ce82931d0249f27e3e0f806dd397b2d02060f35",
+      "lab": "Gold Standard Analytics",
+      "product": "KLOW",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/freedom-diagnostics/klow/klow-80mg-2026-11-04-COA-0117.jpg",
+      "bytes": 93635,
+      "sha256": "2456f1a64136bc86a742d6cd7951c20435a90dc301d6f056c0fc5d40d5bdf7f4",
+      "lab": "Freedom Diagnostics",
+      "product": "KLOW",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/gold-standard-analytics/mots-c/mots-c-strength-unreported-2026-11-17-COA-0118.jpg",
+      "bytes": 67089,
+      "sha256": "058ff96b3ba3ecc136832dbdbed26bc8ba90920e2c35a6afd022d29ac059b0bf",
+      "lab": "Gold Standard Analytics",
+      "product": "MOTS-C",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/janoshik/retatrutide/retatrutide-30mg-2026-12-01-COA-0119.jpg",
+      "bytes": 53423,
+      "sha256": "ee033cfaa4d2772aed15d98532e90a2b2b9ed0b67b6141c01d56f9102098b301",
+      "lab": "Janoshik",
+      "product": "Retatrutide",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/gold-standard-analytics/semax/semax-strength-unreported-2026-11-17-COA-0120.jpg",
+      "bytes": 66787,
+      "sha256": "18661c54b90cdc20d13fa448bb7f0959f66fedb81d7efa1b1bb7e87eebb9bbb7",
+      "lab": "Gold Standard Analytics",
+      "product": "Semax",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/gold-standard-analytics/tb-500/tb-500-strength-unreported-2026-11-17-COA-0121.jpg",
+      "bytes": 67115,
+      "sha256": "44de01271123a1c2f1603acee6b4459437dd6af616cca1967dbe059c5c376555",
+      "lab": "Gold Standard Analytics",
+      "product": "TB-500",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/gold-standard-analytics/tesamorelin/tesamorelin-strength-unreported-2026-11-17-COA-0122.jpg",
+      "bytes": 67846,
+      "sha256": "20cf15d61d3d7e4347cb2e5a6d5dd3b77b6610ea5ea5754a890b53d9db645761",
+      "lab": "Gold Standard Analytics",
+      "product": "Tesamorelin",
+      "role": "image"
+    },
+    {
+      "path": "assets/coa/images/freedom-diagnostics/tirzepatide/tirzepatide-40mg-2026-11-11-COA-0123.jpg",
+      "bytes": 82371,
+      "sha256": "6f75656703b5ebd91c117551eba0bac2167cd05c1000f1f93835604f4d688e0a",
+      "lab": "Freedom Diagnostics",
+      "product": "Tirzepatide",
+      "role": "image"
     }
   ]
 }
